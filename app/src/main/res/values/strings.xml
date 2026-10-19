@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Study Buddy</string>
+
+    <string name="main_title">My Study Sessions</string>
+    <string name="search_hint">Search by subject or date (yyyy-MM-dd)</string>
+    <string name="filter_date">Date</string>
+    <string name="clear">Clear</string>
+    <string name="session_count">%d session(s)</string>
+    <string name="long_press_hint">Long-press a session to delete it</string>
+    <string name="empty_list">No study sessions yet.\nTap \"+ Add Session\" to create one.</string>
+    <string name="no_results">No sessions match your search.</string>
+    <string name="add_session">+ Add Session</string>
+
+    <string name="item_date_time">📅 %1$s    ⏰ %2$s</string>
+    <string name="item_location">📍 %s</string>
+    <string name="joined_badge">JOINED</string>
+    <string name="join">Join</string>
+    <string name="leave">Leave</string>
+    <string name="share">Share</string>
+    <string name="joined_msg">You joined this session</string>
+    <string name="left_msg">You left this session</string>
+    <string name="share_via">Share session via</string>
+    <string name="share_text">Join me for a study session!\nSubject: %1$s\nDate: %2$s\nTime: %3$s\nLocation: %4$s\n(Sent from Study Buddy)</string>
+    <string name="delete_title">Delete session</string>
+    <string name="delete_message">Delete the \"%s\" session?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="deleted_msg">Session deleted</string>
+
+    <string name="add_session_title">Add Study Session</string>
+    <string name="add_heading">New Study Session</string>
+    <string name="label_subject">Subject</string>
+    <string name="hint_subject">e.g. IT342 Wireless Computing</string>
+    <string name="label_location">Location</string>
+    <string name="hint_location">e.g. Library, 2nd floor</string>
+    <string name="label_date_time">Date and Time</string>
+    <string name="pick_date">Select Date</string>
+    <string name="pick_time">Select Time</string>
+    <string name="no_date">No date selected</string>
+    <string name="no_time">No time selected</string>
+    <string name="label_reminder">Reminder</string>
+    <string name="save_session">Save Session</string>
+
+    <string-array name="reminder_options">
+        <item>No reminder</item>
+        <item>1 minute before</item>
+        <item>5 minutes before</item>
+        <item>10 minutes before</item>
+        <item>30 minutes before</item>
+        <item>1 hour before</item>
+    </string-array>
+
+    <string name="err_subject">Please enter a subject</string>
+    <string name="err_location">Please enter a location</string>
+    <string name="err_datetime">Please select both a date and a time</string>
+    <string name="err_past">The session time must be in the future</string>
+    <string name="err_save">Could not save the session</string>
+    <string name="saved_msg">Session saved</string>
+    <string name="saved_with_reminder">Session saved. Reminder set %d minute(s) before.</string>
+    <string name="saved_reminder_passed">Session saved, but the reminder time has already passed.</string>
+
+    <string name="channel_name">Study reminders</string>
+    <string name="channel_description">Reminders before your study sessions start</string>
+    <string name="notif_title">Study session soon: %s</string>
+    <string name="notif_text">Starts in %1$d min at %2$s, %3$s</string>
+</resources>
